@@ -1,0 +1,117 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+     font-family: Poppins, Roboto, sans-serif;
+}
+
+body{
+
+  background-image: url(growtika-nGoCBxiaRO0-unsplash.jpg);
+  background-size: cover;
+  /* backface-visibility: hidden; */
+  /* opacity: 0.5; */
+ color:white;
+ text-align:center;
+ 
+}
+
+.Logo {
+  font-size: 2.5em;
+  font-weight: bold;
+  color:red;
+  margin:20px;
+  background-color: aqua;
+
+  
+
+}
+
+nav a {
+  color:white;
+  text-decoration: none;
+  color: red;
+ /* justify-content: space-evenly;
+   */
+}
+
+header{
+    display: flex;
+    margin-left: 1200px;
+    padding: 20px;
+ justify-content: space-between;
+  
+
+  }
+   
+
+nav :hover{
+    color: rgb(29, 185, 8);
+}
+
+.Hero{
+padding: 80px;
+text-align: center;
+}
+.Hero h1{
+    
+    /* width: 600px;
+    text-align: center; */
+  text-shadow: 0 0 15px rgb(204, 119, 44);
+}
+
+.Hero p {
+  margin: 40px;
+  font-size: 2.2em;
+}
+
+button{
+    background-color: gold;
+}
+
+.Hero :hover{
+    background-color:rgb(217, 30, 5);
+}
+
+.Features{
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card{
+ box-shadow: 0 0 20px;
+ border-radius: 15px;
+ padding: 15px;
+ line-height:1.6;
+
+
+}
+
+.card:hover {
+     transform: scale(1.2);
+  box-shadow: 0 0 20px blueviolet;
+}
+
+
+.card  p{
+  margin-top: 10px;
+}
+
+footer{
+  background-color: brown;
+  
+}
+
+footer p{
+  font-size: 2.5em;
+  font-weight: bold;
+  color: aqua;
+}
+
+.links{
+  background-color: blueviolet;
+}
+
